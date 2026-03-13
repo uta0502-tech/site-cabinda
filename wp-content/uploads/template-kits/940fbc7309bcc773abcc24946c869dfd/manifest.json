@@ -1,0 +1,1063 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Busion - Industrial & Manufacturing Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Homepage",
+            "screenshot": "screenshots\/homepage.jpg",
+            "source": "templates\/homepage.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/template-kit\/homepage\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "About Us",
+            "screenshot": "screenshots\/about-us.jpg",
+            "source": "templates\/about-us.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/template-kit\/about-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Single Service",
+            "screenshot": "screenshots\/single-service.jpg",
+            "source": "templates\/single-service.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/template-kit\/single-project\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Pricing Plan",
+            "screenshot": "screenshots\/pricing-plan.jpg",
+            "source": "templates\/pricing-plan.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/template-kit\/pricing-plan\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Project",
+            "screenshot": "screenshots\/project.jpg",
+            "source": "templates\/project.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/template-kit\/case-study\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "FAQs",
+            "screenshot": "screenshots\/faqs.jpg",
+            "source": "templates\/faqs.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/template-kit\/faqs\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Archive",
+            "screenshot": "screenshots\/archive.jpg",
+            "source": "templates\/archive.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/?elementor_library=archive",
+            "type": "archive",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "archive",
+                "elementor_pro_conditions": [
+                    "include\/archive"
+                ],
+                "additional_template_information": [
+                    "This is a \"Archive\" template for Elementor Pro.",
+                    "This template will display on: All Archives."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/?elementor_library=single-post",
+            "type": "single-post",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "single-post",
+                "elementor_pro_conditions": [
+                    "include\/singular"
+                ],
+                "additional_template_information": [
+                    "This is a \"Single Post\" template for Elementor Pro.",
+                    "This template will display on: All Singular."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Error 404",
+            "screenshot": "screenshots\/error-404.jpg",
+            "source": "templates\/error-404.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/?elementor_library=error-404",
+            "type": "error-404",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "error-404",
+                "elementor_pro_conditions": [
+                    "include\/singular"
+                ],
+                "additional_template_information": [
+                    "This is a \"Error 404\" template for Elementor Pro.",
+                    "This template will display on: All Singular."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Contact Us",
+            "screenshot": "screenshots\/contact-us.jpg",
+            "source": "templates\/contact-us.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/template-kit\/contact-us\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1"
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Busion Header",
+            "screenshot": "screenshots\/busion-header.jpg",
+            "source": "templates\/busion-header.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/?elementor_library=busion-header",
+            "type": "header",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "header",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Header\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        },
+        {
+            "name": "Busion Footer",
+            "screenshot": "screenshots\/busion-footer.jpg",
+            "source": "templates\/busion-footer.json",
+            "preview_url": "https:\/\/kfkit.rometheme.pro\/busion\/?elementor_library=busion-footer",
+            "type": "footer",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": "1",
+                "elementor_library_type": "footer",
+                "elementor_pro_conditions": [
+                    "include\/general"
+                ],
+                "additional_template_information": [
+                    "This is a \"Footer\" template for Elementor Pro.",
+                    "This template will display on: Entire Site."
+                ]
+            },
+            "elementor_pro_required": true
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Elementor Pro",
+            "version": "3.7.1",
+            "file": "elementor-pro\/elementor-pro.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.12.0",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "2.8.5",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "industrial-plant-during-evening-YG23E9E.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/industrial-plant-during-evening-YG23E9E-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 194323,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-YG23E9E"
+        },
+        {
+            "filename": "improve-manufacturing-with-a-team-approach-a-multi-5KVQ4Q8.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/improve-manufacturing-with-a-team-approach-a-multi-5KVQ4Q8-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 131688,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5KVQ4Q8"
+        },
+        {
+            "filename": "industrial-plant-during-evening-YG23E9E-1.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/industrial-plant-during-evening-YG23E9E-1-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 194323,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-YG23E9E"
+        },
+        {
+            "filename": "professional-worker-of-manufacturing-factory-L4SKFLR.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/professional-worker-of-manufacturing-factory-L4SKFLR-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                }
+            ],
+            "filesize": 226172,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-L4SKFLR"
+        },
+        {
+            "filename": "factory-worker-smiling-5RNE46J.png",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/factory-worker-smiling-5RNE46J.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single Service"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 207936,
+            "dimensions": [
+                350,
+                450
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-5RNE46J"
+        },
+        {
+            "filename": "leaders-of-manufacturing-production-plant-VZ5KZR5.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/leaders-of-manufacturing-production-plant-VZ5KZR5-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 144475,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-VZ5KZR5"
+        },
+        {
+            "filename": "Om-Proyek.png",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/Om-Proyek.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 140161,
+            "dimensions": [
+                300,
+                300
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/confident-businessman-at-construction-site-CZCAGAK"
+        },
+        {
+            "filename": "TTD.png",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/TTD.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 8173,
+            "dimensions": [
+                300,
+                183
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "worker-holding-metal-plate-against-manufacturing-m-P27A7ME.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/worker-holding-metal-plate-against-manufacturing-m-P27A7ME-800x333.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single Service"
+                },
+                {
+                    "source": "templates\/pricing-plan.json",
+                    "name": "Pricing Plan"
+                },
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/archive.json",
+                    "name": "Archive"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 202662,
+            "dimensions": [
+                1920,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-P27A7ME"
+        },
+        {
+            "filename": "Logo-1.png",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/Logo-1.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 7795,
+            "dimensions": [
+                300,
+                116
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/the-logos-60-SYXSJF"
+        },
+        {
+            "filename": "Logo-2.png",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/Logo-2.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 9478,
+            "dimensions": [
+                300,
+                116
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/the-logos-60-SYXSJF"
+        },
+        {
+            "filename": "Logo-3.png",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/Logo-3.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 7215,
+            "dimensions": [
+                300,
+                116
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/the-logos-60-SYXSJF"
+        },
+        {
+            "filename": "Logo-4.png",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/Logo-4.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 6855,
+            "dimensions": [
+                300,
+                116
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/the-logos-60-SYXSJF"
+        },
+        {
+            "filename": "Logo-5.png",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/Logo-5.png",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/contact-us.json",
+                    "name": "Contact Us"
+                }
+            ],
+            "filesize": 9135,
+            "dimensions": [
+                300,
+                116
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "no",
+            "image_urls": "https:\/\/elements.envato.com\/the-logos-60-SYXSJF"
+        },
+        {
+            "filename": "industry-steam-turbine-manufacture-NJU7AZN.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/industry-steam-turbine-manufacture-NJU7AZN.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                }
+            ],
+            "filesize": 162996,
+            "dimensions": [
+                700,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-NJU7AZN"
+        },
+        {
+            "filename": "female-engineer-man-working-at-industrial-robot-in-DD248CV.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/female-engineer-man-working-at-industrial-robot-in-DD248CV-800x333.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/pricing-plan.json",
+                    "name": "Pricing Plan"
+                }
+            ],
+            "filesize": 118244,
+            "dimensions": [
+                1920,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DD248CV"
+        },
+        {
+            "filename": "man-is-working-at-the-busy-metal-factory-6PR9MVU1.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/man-is-working-at-the-busy-metal-factory-6PR9MVU1.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                }
+            ],
+            "filesize": 201703,
+            "dimensions": [
+                700,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PR9MVU1"
+        },
+        {
+            "filename": "young-female-asian-service-engineer-holding-robot-3FKG2LQ.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/young-female-asian-service-engineer-holding-robot-3FKG2LQ.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                }
+            ],
+            "filesize": 252226,
+            "dimensions": [
+                700,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-3FKG2LQ"
+        },
+        {
+            "filename": "engineering-industrial-machine-WBA83DX.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/engineering-industrial-machine-WBA83DX.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                }
+            ],
+            "filesize": 200740,
+            "dimensions": [
+                700,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-WBA83DX"
+        },
+        {
+            "filename": "smiling-young-businesswoman-with-notebook-in-the-c-APEY22T.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/smiling-young-businesswoman-with-notebook-in-the-c-APEY22T-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 253071,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-APEY22T"
+        },
+        {
+            "filename": "improve-manufacturing-with-a-team-approach-a-multi-Y2PL9P5.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/improve-manufacturing-with-a-team-approach-a-multi-Y2PL9P5-800x333.jpg",
+            "templates": [
+                {
+                    "source": "templates\/homepage.json",
+                    "name": "Homepage"
+                },
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/archive.json",
+                    "name": "Archive"
+                }
+            ],
+            "filesize": 221193,
+            "dimensions": [
+                1920,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-Y2PL9P5"
+        },
+        {
+            "filename": "cinematic-image-of-a-senior-business-man-TXGKASB.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/cinematic-image-of-a-senior-business-man-TXGKASB-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 191369,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-TXGKASB"
+        },
+        {
+            "filename": "business-man-in-the-subway-KW75GVE.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/business-man-in-the-subway-KW75GVE-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 207670,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-KW75GVE"
+        },
+        {
+            "filename": "young-businesswoman-working-in-office-8MH3WAA.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/young-businesswoman-working-in-office-8MH3WAA-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 191995,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-8MH3WAA"
+        },
+        {
+            "filename": "happy-mature-business-man-8YFT4BQ.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/happy-mature-business-man-8YFT4BQ-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about-us.json",
+                    "name": "About Us"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 213974,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-8YFT4BQ"
+        },
+        {
+            "filename": "robot-engineer-asian-man-JZQJ39Z.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/robot-engineer-asian-man-JZQJ39Z-800x333.jpg",
+            "templates": [
+                {
+                    "source": "templates\/single-service.json",
+                    "name": "Single Service"
+                }
+            ],
+            "filesize": 234514,
+            "dimensions": [
+                1920,
+                800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-JZQJ39Z"
+        },
+        {
+            "filename": "both-of-engineers-are-manipulating-a-welding-robot-ML7LK9W.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/both-of-engineers-are-manipulating-a-welding-robot-ML7LK9W.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                }
+            ],
+            "filesize": 188512,
+            "dimensions": [
+                700,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-ML7LK9W"
+        },
+        {
+            "filename": "serious-mature-male-worker-of-quality-control-mana-FYUQ6QX.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/serious-mature-male-worker-of-quality-control-mana-FYUQ6QX.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                }
+            ],
+            "filesize": 197225,
+            "dimensions": [
+                700,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-FYUQ6QX"
+        },
+        {
+            "filename": "innovation-covid-and-scientist-woman-with-microsco-PA6KXDA.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/innovation-covid-and-scientist-woman-with-microsco-PA6KXDA.jpg",
+            "templates": [
+                {
+                    "source": "templates\/project.json",
+                    "name": "Project"
+                }
+            ],
+            "filesize": 173473,
+            "dimensions": [
+                700,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-PA6KXDA"
+        },
+        {
+            "filename": "confident-happy-and-smiling-business-woman-standin-WQ254GW.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/confident-happy-and-smiling-business-woman-standin-WQ254GW-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 181702,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-WQ254GW"
+        },
+        {
+            "filename": "portrait-of-a-business-man-HWYNCJE.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/portrait-of-a-business-man-HWYNCJE-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 190784,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-HWYNCJE"
+        },
+        {
+            "filename": "business-woman-VKBQ9L5.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/business-woman-VKBQ9L5-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 160304,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-VKBQ9L5"
+        },
+        {
+            "filename": "business-woman-MCSQA8D.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/business-woman-MCSQA8D-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 152700,
+            "dimensions": [
+                900,
+                900
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-MCSQA8D"
+        },
+        {
+            "filename": "steel-manufacturing-plant-shanghai-china-NBZLQL9.jpg",
+            "thumbnail_url": "http:\/\/kfkit.rometheme.pro\/busion\/wp-content\/uploads\/sites\/49\/2023\/03\/steel-manufacturing-plant-shanghai-china-NBZLQL9-800x450.jpg",
+            "templates": [
+                {
+                    "source": "templates\/error-404.json",
+                    "name": "Error 404"
+                }
+            ],
+            "filesize": 249623,
+            "dimensions": [
+                1920,
+                1080
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-NBZLQL9"
+        }
+    ]
+}
